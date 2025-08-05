@@ -1,2 +1,2 @@
 ---
-# vars file for logtest
+node_exporter_version: "1.9.1"
